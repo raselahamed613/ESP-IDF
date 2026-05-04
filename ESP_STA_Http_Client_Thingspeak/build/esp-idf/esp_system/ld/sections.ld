@@ -1,6 +1,6 @@
 /* Automatically generated file; DO NOT EDIT */
 /* Espressif IoT Development Framework Linker Script */
-/* Generated from: G:\programming\ESP-IDF\ESP_STA_Http_Client_Thingspeak\build\esp-idf\esp_system\ld\sections.ld.in */
+/* Generated from: G:\programming\ESP-IDF\git\ESP-IDF\ESP_STA_Http_Client_Thingspeak\build\esp-idf\esp_system\ld\sections.ld.in */
 
 /*
 

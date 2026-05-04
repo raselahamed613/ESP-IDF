@@ -1,13 +1,13 @@
 # Target labels
  bootloader
 # Source files and their labels
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/CMakeFiles/bootloader
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/CMakeFiles/bootloader.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/CMakeFiles/bootloader-complete.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
-G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/CMakeFiles/bootloader
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/CMakeFiles/bootloader.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/CMakeFiles/bootloader-complete.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

@@ -1,4 +1,4 @@
-# Install script for directory: G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak
+# Install script for directory: G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,7 +39,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/esp-idf/cmake_install.cmake")
+  include("G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/esp-idf/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -1,4 +1,4 @@
-# Install script for directory: G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/main
+# Install script for directory: G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/main
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

@@ -1,4 +1,4 @@
-/* * Data converted from G:/programming/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/esp-idf/mbedtls/x509_crt_bundle
+/* * Data converted from G:/programming/ESP-IDF/git/ESP-IDF/ESP_STA_Http_Client_Thingspeak/build/esp-idf/mbedtls/x509_crt_bundle
  */
 .data
 #if !defined (__APPLE__) && !defined (__linux__)
