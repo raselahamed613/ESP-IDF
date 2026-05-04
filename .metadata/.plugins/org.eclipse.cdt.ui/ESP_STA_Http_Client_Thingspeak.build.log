@@ -1,0 +1,20 @@
+                             Memory Type Usage Summary                              
++----------------------------------------------------------------------------------+
+| Memory Type/Section   | Used [bytes] | Used [%] | Remain [bytes] | Total [bytes] |
+|-----------------------+--------------+----------+----------------+---------------|
+| Flash Code            |       597978 |    17.89 |        2744326 |       3342304 |
+|    .text              |       597978 |    17.89 |                |               |
+| Flash Data            |       145880 |     3.48 |        4048392 |       4194272 |
+|    .rodata            |       145624 |     3.47 |                |               |
+|    .appdesc           |          256 |     0.01 |                |               |
+| IRAM                  |        94963 |    72.45 |          36109 |        131072 |
+|    .text              |        93935 |    71.67 |                |               |
+|    .vectors           |         1027 |     0.78 |                |               |
+| DRAM                  |        34448 |    19.06 |         146288 |        180736 |
+|    .bss               |        18352 |    10.15 |                |               |
+|    .data              |        16096 |     8.91 |                |               |
+| RTC SLOW              |           24 |     0.29 |           8168 |          8192 |
+|    .rtc_slow_reserved |           24 |     0.29 |                |               |
++----------------------------------------------------------------------------------+
+C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/\components\partition_table\gen_esp32part.py G:\programming\ESP-IDF\ESP_STA_Http_Client_Thingspeak\build\partition_table\partition-table.bin
+Total time taken to build the project: 25,806 ms

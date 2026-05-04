@@ -1,0 +1,20 @@
+                             Memory Type Usage Summary                              
++----------------------------------------------------------------------------------+
+| Memory Type/Section   | Used [bytes] | Used [%] | Remain [bytes] | Total [bytes] |
+|-----------------------+--------------+----------+----------------+---------------|
+| Flash Code            |       541498 |     16.2 |        2800806 |       3342304 |
+|    .text              |       541498 |     16.2 |                |               |
+| Flash Data            |       128900 |     3.07 |        4065372 |       4194272 |
+|    .rodata            |       128644 |     3.07 |                |               |
+|    .appdesc           |          256 |     0.01 |                |               |
+| IRAM                  |        95051 |    72.52 |          36021 |        131072 |
+|    .text              |        94023 |    71.73 |                |               |
+|    .vectors           |         1027 |     0.78 |                |               |
+| DRAM                  |        33040 |    18.28 |         147696 |        180736 |
+|    .bss               |        16960 |     9.38 |                |               |
+|    .data              |        16080 |      8.9 |                |               |
+| RTC SLOW              |           24 |     0.29 |           8168 |          8192 |
+|    .rtc_slow_reserved |           24 |     0.29 |                |               |
++----------------------------------------------------------------------------------+
+C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/\components\partition_table\gen_esp32part.py G:\programming\ESP-IDF\softap_sta\build\partition_table\partition-table.bin
+Total time taken to build the project: 598 ms
