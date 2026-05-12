@@ -9,7 +9,7 @@ LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32
 LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32/com.espressif.idf.launch.serial.core.board=ESP-WROVER-KIT 3.3V
 LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32/com.espressif.idf.launch.serial.core.flash_voltage=default
 LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32/com.espressif.idf.launch.serial.core.idfTarget=esp32
-LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32/com.espressif.idf.launch.serial.core.serialPort=
+LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32/com.espressif.idf.launch.serial.core.serialPort=COM4
 LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32/name=esp32
 LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32/os=esp32
 LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32c2/arch=riscv32
@@ -56,8 +56,9 @@ LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32
 LaunchTargetManager/com.espressif.idf.launch.serial.core.serialFlashTarget,esp32s3/os=esp32s3
 LaunchTargetManager/configs/ESP_STA_Http_Client_Thingspeak=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
 LaunchTargetManager/configs/ESP_STA_Http_Client_Thingspeak\ Debug=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
+LaunchTargetManager/configs/Mqtt_WiFi_station=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
 LaunchTargetManager/configs/esp_http_client=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32c6
-LaunchTargetManager/configs/mqtt_exampels=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
+LaunchTargetManager/configs/mqtt_exampels=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32c6
 LaunchTargetManager/configs/softap_sta=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
 LaunchTargetManager/configs/softap_sta\ Debug=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
 LaunchTargetManager/configs/ssl=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
@@ -73,6 +74,8 @@ com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:softap_sta\ Debug/active
 com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:wifi_test\ Debug/activeLaunchMode=debug
 com.espressif.idf.launch.serial.core.idf.descriptorType\:ESP_STA_Http_Client_Thingspeak/activeLaunchMode=run
 com.espressif.idf.launch.serial.core.idf.descriptorType\:ESP_STA_Http_Client_Thingspeak/activeLaunchTarget=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
+com.espressif.idf.launch.serial.core.idf.descriptorType\:Mqtt_WiFi_station/activeLaunchMode=run
+com.espressif.idf.launch.serial.core.idf.descriptorType\:Mqtt_WiFi_station/activeLaunchTarget=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
 com.espressif.idf.launch.serial.core.idf.descriptorType\:esp_http_client/activeLaunchMode=run
 com.espressif.idf.launch.serial.core.idf.descriptorType\:esp_http_client/activeLaunchTarget=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32c6
 com.espressif.idf.launch.serial.core.idf.descriptorType\:mqtt_exampels/activeLaunchMode=run
@@ -82,5 +85,5 @@ com.espressif.idf.launch.serial.core.idf.descriptorType\:ssl/activeLaunchMode=ru
 com.espressif.idf.launch.serial.core.idf.descriptorType\:tcp/activeLaunchMode=run
 com.espressif.idf.launch.serial.core.idf.descriptorType\:wifi_test/activeLaunchMode=run
 com.espressif.idf.launch.serial.core.idf.descriptorType\:wifi_test/activeLaunchTarget=com.espressif.idf.launch.serial.core.serialFlashTarget\:esp32
-configDescList=com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:wifi_test Debug,com.espressif.idf.launch.serial.core.idf.descriptorType\:wifi_test,com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:softap_sta Debug,com.espressif.idf.launch.serial.core.idf.descriptorType\:softap_sta,com.espressif.idf.launch.serial.core.idf.descriptorType\:ESP_STA_Http_Client_Thingspeak,com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:ESP_STA_Http_Client_Thingspeak Debug,com.espressif.idf.launch.serial.core.idf.descriptorType\:ssl,com.espressif.idf.launch.serial.core.idf.descriptorType\:tcp,com.espressif.idf.launch.serial.core.idf.descriptorType\:mqtt_exampels
+configDescList=com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:wifi_test Debug,com.espressif.idf.launch.serial.core.idf.descriptorType\:wifi_test,com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:softap_sta Debug,com.espressif.idf.launch.serial.core.idf.descriptorType\:softap_sta,com.espressif.idf.launch.serial.core.idf.descriptorType\:ESP_STA_Http_Client_Thingspeak,com.espressif.idf.debug.gdbjtag.openocd.descriptorType\:ESP_STA_Http_Client_Thingspeak Debug,com.espressif.idf.launch.serial.core.idf.descriptorType\:ssl,com.espressif.idf.launch.serial.core.idf.descriptorType\:tcp,com.espressif.idf.launch.serial.core.idf.descriptorType\:mqtt_exampels,com.espressif.idf.launch.serial.core.idf.descriptorType\:Mqtt_WiFi_station
 eclipse.preferences.version=1
