@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="ASCII"?>
 <application:Application xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:advanced="http://www.eclipse.org/ui/2010/UIModel/application/ui/advanced" xmlns:application="http://www.eclipse.org/ui/2010/UIModel/application" xmlns:basic="http://www.eclipse.org/ui/2010/UIModel/application/ui/basic" xmlns:menu="http://www.eclipse.org/ui/2010/UIModel/application/ui/menu" xmi:id="_SeT4cEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.e4.legacy.ide.application" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_SeT4cUd-EfGFSP8Kk9hr2w" bindingContexts="_SeVI4Ed-EfGFSP8Kk9hr2w">
-  <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;workbench>&#xD;&#xA;&lt;mruList>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.espressif.idf.sdk.config.ui.editor&quot; name=&quot;sdkconfig.defaults&quot; tooltip=&quot;ESP_STA_Http_Client_Thingspeak/sdkconfig.defaults&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ESP_STA_Http_Client_Thingspeak/sdkconfig.defaults&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;station_example_main.c&quot; tooltip=&quot;ESP_STA_Http_Client_Thingspeak/main/station_example_main.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ESP_STA_Http_Client_Thingspeak/main/station_example_main.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;softap_sta.c&quot; tooltip=&quot;softap_sta/main/softap_sta.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/softap_sta/main/softap_sta.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.ui.DefaultTextEditor&quot; name=&quot;README.md&quot; tooltip=&quot;wifi_test/README.md&quot;>&#xD;&#xA;&lt;persistable path=&quot;/wifi_test/README.md&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;/mruList>&#xD;&#xA;&lt;/workbench>"/>
+  <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;workbench>&#xD;&#xA;&lt;mruList>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;station_example_main.c&quot; tooltip=&quot;mqtt_exampels/main/station_example_main.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/mqtt_exampels/main/station_example_main.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;app_main.c&quot; tooltip=&quot;ssl/main/app_main.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ssl/main/app_main.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;app_main.c&quot; tooltip=&quot;tcp/main/app_main.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/tcp/main/app_main.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;wifi_test/main/main.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/wifi_test/main/main.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.ui.DefaultTextEditor&quot; name=&quot;pytest_mqtt_ssl.py&quot; tooltip=&quot;ssl/pytest_mqtt_ssl.py&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ssl/pytest_mqtt_ssl.py&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.cthing.cmakeed.ui.editor.CMakeEditor&quot; name=&quot;CMakeLists.txt&quot; tooltip=&quot;ssl/CMakeLists.txt&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ssl/CMakeLists.txt&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.cthing.cmakeed.ui.editor.CMakeEditor&quot; name=&quot;CMakeLists.txt&quot; tooltip=&quot;ssl/main/CMakeLists.txt&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ssl/main/CMakeLists.txt&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.espressif.idf.sdk.config.ui.editor&quot; name=&quot;sdkconfig.defaults&quot; tooltip=&quot;ESP_STA_Http_Client_Thingspeak/sdkconfig.defaults&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ESP_STA_Http_Client_Thingspeak/sdkconfig.defaults&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;station_example_main.c&quot; tooltip=&quot;ESP_STA_Http_Client_Thingspeak/main/station_example_main.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/ESP_STA_Http_Client_Thingspeak/main/station_example_main.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;softap_sta.c&quot; tooltip=&quot;softap_sta/main/softap_sta.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/softap_sta/main/softap_sta.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.ui.DefaultTextEditor&quot; name=&quot;README.md&quot; tooltip=&quot;wifi_test/README.md&quot;>&#xD;&#xA;&lt;persistable path=&quot;/wifi_test/README.md&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;/mruList>&#xD;&#xA;&lt;/workbench>"/>
   <tags>activeSchemeId:org.eclipse.ui.defaultAcceleratorConfiguration</tags>
-  <children xsi:type="basic:TrimmedWindow" xmi:id="_SeT4cUd-EfGFSP8Kk9hr2w" elementId="IDEWindow" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_SeT4ckd-EfGFSP8Kk9hr2w" x="-7" y="0" width="974" height="1039">
+  <children xsi:type="basic:TrimmedWindow" xmi:id="_SeT4cUd-EfGFSP8Kk9hr2w" elementId="IDEWindow" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_SeT4ckd-EfGFSP8Kk9hr2w" x="2295" y="-23" width="974" height="1039">
     <persistedState key="coolBarVisible" value="true"/>
     <persistedState key="perspectiveBarVisible" value="true"/>
     <persistedState key="isRestored" value="true"/>
@@ -65,8 +65,9 @@
           <tags>persp.showIn:org.eclipse.tm.terminal.view.ui.TerminalsView</tags>
           <tags>persp.newWizSC:com.espressif.idf.ui.new.project.wizard</tags>
           <tags>persp.newWizSC:com.espressif.idf.ui.component.wizard</tags>
-          <children xsi:type="basic:PartSashContainer" xmi:id="_SeT4dUd-EfGFSP8Kk9hr2w" selectedElement="_SeT4ekd-EfGFSP8Kk9hr2w" horizontal="true">
+          <children xsi:type="basic:PartSashContainer" xmi:id="_SeT4dUd-EfGFSP8Kk9hr2w" selectedElement="_SeT4dkd-EfGFSP8Kk9hr2w" horizontal="true">
             <children xsi:type="basic:PartStack" xmi:id="_SeT4dkd-EfGFSP8Kk9hr2w" elementId="topLeft" containerData="1161" selectedElement="_SeT4eEd-EfGFSP8Kk9hr2w">
+              <tags>active</tags>
               <children xsi:type="advanced:Placeholder" xmi:id="_SeT4d0d-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.navigator.ProjectExplorer" toBeRendered="false" ref="_SeVGsEd-EfGFSP8Kk9hr2w" closeable="true">
                 <tags>View</tags>
                 <tags>categoryTag:General</tags>
@@ -80,8 +81,8 @@
                 <tags>categoryTag:General</tags>
               </children>
             </children>
-            <children xsi:type="basic:PartSashContainer" xmi:id="_SeT4ekd-EfGFSP8Kk9hr2w" containerData="8839" selectedElement="_SeT4e0d-EfGFSP8Kk9hr2w">
-              <children xsi:type="basic:PartSashContainer" xmi:id="_SeT4e0d-EfGFSP8Kk9hr2w" containerData="4491" selectedElement="_SeT4fEd-EfGFSP8Kk9hr2w" horizontal="true">
+            <children xsi:type="basic:PartSashContainer" xmi:id="_SeT4ekd-EfGFSP8Kk9hr2w" containerData="8839" selectedElement="_SeT4gUd-EfGFSP8Kk9hr2w">
+              <children xsi:type="basic:PartSashContainer" xmi:id="_SeT4e0d-EfGFSP8Kk9hr2w" containerData="8499" selectedElement="_SeT4fEd-EfGFSP8Kk9hr2w" horizontal="true">
                 <children xsi:type="advanced:Placeholder" xmi:id="_SeT4fEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.editorss" containerData="7500" ref="_SeUhJEd-EfGFSP8Kk9hr2w"/>
                 <children xsi:type="basic:PartStack" xmi:id="_SeT4fUd-EfGFSP8Kk9hr2w" elementId="topRight" toBeRendered="false" containerData="2500">
                   <children xsi:type="advanced:Placeholder" xmi:id="_SeT4fkd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.views.ContentOutline" toBeRendered="false" ref="_SeVHEUd-EfGFSP8Kk9hr2w" closeable="true">
@@ -98,7 +99,9 @@
                   </children>
                 </children>
               </children>
-              <children xsi:type="basic:PartStack" xmi:id="_SeT4gUd-EfGFSP8Kk9hr2w" elementId="bottom" containerData="5509" selectedElement="_SeT4hEd-EfGFSP8Kk9hr2w">
+              <children xsi:type="basic:PartStack" xmi:id="_SeT4gUd-EfGFSP8Kk9hr2w" elementId="bottom" containerData="1501" selectedElement="_SeT4hEd-EfGFSP8Kk9hr2w">
+                <tags>Language Servers</tags>
+                <tags>General</tags>
                 <children xsi:type="advanced:Placeholder" xmi:id="_SeT4gkd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.views.ProblemView" ref="_SeVGyUd-EfGFSP8Kk9hr2w" closeable="true">
                   <tags>View</tags>
                   <tags>categoryTag:General</tags>
@@ -118,6 +121,14 @@
                 <children xsi:type="advanced:Placeholder" xmi:id="_SeT4hkd-EfGFSP8Kk9hr2w" elementId="org.eclipse.tm.terminal.view.ui.TerminalsView" ref="_SeVHGEd-EfGFSP8Kk9hr2w" closeable="true">
                   <tags>View</tags>
                   <tags>categoryTag:Terminal</tags>
+                </children>
+                <children xsi:type="advanced:Placeholder" xmi:id="_DUIFEUexEfG6HKOGJ00adQ" elementId="org.eclipse.lsp4e.operations.typeHierarchy.TypeHierarchyView" ref="_DUIFEEexEfG6HKOGJ00adQ" closeable="true">
+                  <tags>View</tags>
+                  <tags>categoryTag:Language Servers</tags>
+                </children>
+                <children xsi:type="advanced:Placeholder" xmi:id="_F30J0EexEfG6HKOGJ00adQ" elementId="org.eclipse.search.ui.views.SearchView" ref="_F3ziwEexEfG6HKOGJ00adQ" closeable="true">
+                  <tags>View</tags>
+                  <tags>categoryTag:General</tags>
                 </children>
               </children>
             </children>
@@ -164,24 +175,9 @@
       <tags>categoryTag:Help</tags>
     </sharedElements>
     <sharedElements xsi:type="advanced:Area" xmi:id="_SeUhJEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.editorss" selectedElement="_SeUhJUd-EfGFSP8Kk9hr2w">
-      <children xsi:type="basic:PartStack" xmi:id="_SeUhJUd-EfGFSP8Kk9hr2w" elementId="org.eclipse.e4.primaryDataStack" selectedElement="_SeUhJkd-EfGFSP8Kk9hr2w">
+      <children xsi:type="basic:PartStack" xmi:id="_SeUhJUd-EfGFSP8Kk9hr2w" elementId="org.eclipse.e4.primaryDataStack">
         <tags>EditorStack</tags>
         <tags>org.eclipse.e4.primaryDataStack</tags>
-        <tags>active</tags>
-        <tags>noFocus</tags>
-        <children xsi:type="basic:Part" xmi:id="_SeUhJkd-EfGFSP8Kk9hr2w" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="station_example_main.c" iconURI="platform:/plugin/org.eclipse.cdt.lsp/icons/c.png" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.cdt.lsp.CEditor&quot; name=&quot;station_example_main.c&quot; partName=&quot;station_example_main.c&quot; title=&quot;station_example_main.c&quot; tooltip=&quot;ESP_STA_Http_Client_Thingspeak/main/station_example_main.c&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/ESP_STA_Http_Client_Thingspeak/main/station_example_main.c&quot;/>&#xD;&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;5822&quot; selectionTopPixel=&quot;1955&quot;/>&#xD;&#xA;&lt;/editor>"/>
-          <tags>Editor</tags>
-          <tags>removeOnHide</tags>
-          <tags>org.eclipse.cdt.lsp.CEditor</tags>
-          <tags>active</tags>
-        </children>
-        <children xsi:type="basic:Part" xmi:id="_SeVGrEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="SDK Configuration (sdkconfig.defaults)" iconURI="platform:/plugin/com.espressif.idf.sdk.config.ui/icons/sdkconfig.png" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;com.espressif.idf.sdk.config.ui.editor&quot; name=&quot;sdkconfig.defaults&quot; partName=&quot;SDK Configuration (sdkconfig.defaults)&quot; title=&quot;SDK Configuration (sdkconfig.defaults)&quot; tooltip=&quot;ESP_STA_Http_Client_Thingspeak/sdkconfig.defaults&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/ESP_STA_Http_Client_Thingspeak/sdkconfig.defaults&quot;/>&#xD;&#xA;&lt;/editor>"/>
-          <tags>Editor</tags>
-          <tags>removeOnHide</tags>
-          <tags>com.espressif.idf.sdk.config.ui.editor</tags>
-        </children>
       </children>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_SeVGsEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.navigator.ProjectExplorer" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Project Explorer" iconURI="platform:/plugin/org.eclipse.ui.navigator.resources/icons/full/eview16/resource_persp.png" tooltip="" closeable="true">
@@ -199,14 +195,16 @@
     <sharedElements xsi:type="basic:Part" xmi:id="_SeVGs0d-EfGFSP8Kk9hr2w" elementId="org.eclipse.cdt.ui.CView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="C/C++ Projects" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/view16/cview.gif" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.internal.ui.cview.CView"/>
       <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.cdt.ui"/>
-      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view horizontalPosition=&quot;0&quot; verticalPosition=&quot;0&quot;>&#xD;&#xA;&lt;expanded>&#xD;&#xA;&lt;element path=&quot;G:\programming\ESP-IDF\ESP_STA_Http_Client_Thingspeak&quot;/>&#xD;&#xA;&lt;/expanded>&#xD;&#xA;&lt;selection/>&#xD;&#xA;&lt;customFilters userDefinedPatternsEnabled=&quot;false&quot;>&#xD;&#xA;&lt;xmlDefinedFilters>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ArchiveFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.NonCElementFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ForwardDeclarationFilter&quot; isEnabled=&quot;true&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.SharedFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.UsingDeclarationFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.ui.CView_patternFilterId_.*&quot; isEnabled=&quot;true&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.AnonymousStructFilter&quot; isEnabled=&quot;true&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ClosedProjectFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.NonCProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ObjectFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ExecutableFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.MacroDirectiveFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;/xmlDefinedFilters>&#xD;&#xA;&lt;/customFilters>&#xD;&#xA;&lt;/view>"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view horizontalPosition=&quot;0&quot; verticalPosition=&quot;0&quot;>&#xD;&#xA;&lt;expanded>&#xD;&#xA;&lt;element path=&quot;G:\programming\ESP-IDF\git\ESP-IDF\mqtt_exampels&quot;/>&#xD;&#xA;&lt;element path=&quot;G:\programming\ESP-IDF\git\ESP-IDF\ssl\main&quot;/>&#xD;&#xA;&lt;/expanded>&#xD;&#xA;&lt;selection>&#xD;&#xA;&lt;element path=&quot;G:/programming/ESP-IDF/git/ESP-IDF/mqtt_exampels&quot;/>&#xD;&#xA;&lt;/selection>&#xD;&#xA;&lt;customFilters userDefinedPatternsEnabled=&quot;false&quot;>&#xD;&#xA;&lt;xmlDefinedFilters>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ArchiveFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.NonCElementFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ForwardDeclarationFilter&quot; isEnabled=&quot;true&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.SharedFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.UsingDeclarationFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.ui.CView_patternFilterId_.*&quot; isEnabled=&quot;true&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.AnonymousStructFilter&quot; isEnabled=&quot;true&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ClosedProjectFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.NonCProjectsFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ObjectFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.ExecutableFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;child filterId=&quot;org.eclipse.cdt.internal.ui.CView.MacroDirectiveFilter&quot; isEnabled=&quot;false&quot;/>&#xD;&#xA;&lt;/xmlDefinedFilters>&#xD;&#xA;&lt;/customFilters>&#xD;&#xA;&lt;/view>"/>
       <tags>View</tags>
       <tags>categoryTag:C/C++</tags>
+      <tags>active</tags>
+      <tags>activeOnClose</tags>
       <menus xmi:id="_SeVGtEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.cdt.ui.CView">
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
       </menus>
-      <toolbar xmi:id="_SeVGwUd-EfGFSP8Kk9hr2w" elementId="org.eclipse.cdt.ui.CView"/>
+      <toolbar xmi:id="_SeVGwUd-EfGFSP8Kk9hr2w" elementId="org.eclipse.cdt.ui.CView" visible="false"/>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_SeVGyEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.views.BookmarkView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Bookmarks" iconURI="platform:/plugin/org.eclipse.ui.ide/icons/full/eview16/bkmrk_nav.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.internal.views.markers.BookmarksView"/>
@@ -248,7 +246,7 @@
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
       </menus>
-      <toolbar xmi:id="_SeVG1Ud-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.console.ConsoleView"/>
+      <toolbar xmi:id="_SeVG1Ud-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.console.ConsoleView" visible="false"/>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_SeVG_Ud-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.views.PropertySheet" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Properties" iconURI="platform:/plugin/org.eclipse.ui.views/icons/full/eview16/prop_ps.png" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="org.eclipse.ui.views.properties.PropertySheet"/>
@@ -304,6 +302,30 @@
       </menus>
       <toolbar xmi:id="_SeVHG0d-EfGFSP8Kk9hr2w" elementId="org.eclipse.tm.terminal.view.ui.TerminalsView" visible="false"/>
     </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_DUIFEEexEfG6HKOGJ00adQ" elementId="org.eclipse.lsp4e.operations.typeHierarchy.TypeHierarchyView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Type Hierarchy" iconURI="platform:/plugin/org.eclipse.lsp4e/icons/full/dlcl16/type_hierarchy.gif" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.lsp4e"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.lsp4e.operations.typeHierarchy.TypeHierarchyView"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <tags>View</tags>
+      <tags>categoryTag:Language Servers</tags>
+      <menus xmi:id="_DUVgcEexEfG6HKOGJ00adQ" elementId="org.eclipse.lsp4e.operations.typeHierarchy.TypeHierarchyView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_DUVgcUexEfG6HKOGJ00adQ" elementId="org.eclipse.lsp4e.operations.typeHierarchy.TypeHierarchyView" visible="false"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_F3ziwEexEfG6HKOGJ00adQ" elementId="org.eclipse.search.ui.views.SearchView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Search" iconURI="platform:/plugin/org.eclipse.search/icons/full/eview16/searchres.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.search"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.search2.internal.ui.SearchView"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view isPinned=&quot;false&quot;>&#xD;&#xA;&lt;view IMemento.internal.id=&quot;&quot; org.eclipse.search.lastActivation=&quot;0&quot;/>&#xD;&#xA;&lt;view IMemento.internal.id=&quot;org.eclipse.lsp4e.lsResultPage&quot; org.eclipse.search.lastActivation=&quot;1&quot; org.eclipse.search.resultpage.layout=&quot;2&quot; org.eclipse.search.resultpage.limit=&quot;1000&quot; org.eclipse.search.resultpage.sorting=&quot;2&quot;/>&#xD;&#xA;&lt;/view>"/>
+      <tags>View</tags>
+      <tags>categoryTag:General</tags>
+      <menus xmi:id="_F38ssEexEfG6HKOGJ00adQ" elementId="org.eclipse.search.ui.views.SearchView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_F38ssUexEfG6HKOGJ00adQ" elementId="org.eclipse.search.ui.views.SearchView" visible="false"/>
+    </sharedElements>
     <trimBars xmi:id="_SeVHJ0d-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.main.toolbar" contributorURI="platform:/plugin/org.eclipse.ui.workbench">
       <children xsi:type="menu:ToolControl" xmi:id="_SeVHKEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.launchbar" contributionURI="bundleclass://org.eclipse.launchbar.ui.controls/org.eclipse.launchbar.ui.controls.internal.LaunchBarControl"/>
       <children xsi:type="menu:ToolBar" xmi:id="_SeVHKUd-EfGFSP8Kk9hr2w" elementId="group.file" toBeRendered="false">
@@ -312,7 +334,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_SeVHK0d-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_SeVHM0d-EfGFSP8Kk9hr2w" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_SeWW40d-EfGFSP8Kk9hr2w"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_NaBo8EevEfG6HKOGJ00adQ" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_SeWW40d-EfGFSP8Kk9hr2w"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_SeVHO0d-EfGFSP8Kk9hr2w" elementId="group.edit" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -320,8 +342,8 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_SeVHPUd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.workbench.edit">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_SeVHP0d-EfGFSP8Kk9hr2w" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.png" tooltip="Undo" command="_SeWWyEd-EfGFSP8Kk9hr2w"/>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_SeVHQEd-EfGFSP8Kk9hr2w" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.png" tooltip="Redo" enabled="false" command="_SeWXjUd-EfGFSP8Kk9hr2w"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_NaEFMEevEfG6HKOGJ00adQ" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.png" tooltip="Undo" enabled="false" command="_SeWWyEd-EfGFSP8Kk9hr2w"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_NaFTUEevEfG6HKOGJ00adQ" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.png" tooltip="Redo" enabled="false" command="_SeWXjUd-EfGFSP8Kk9hr2w"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_SeVHQUd-EfGFSP8Kk9hr2w" elementId="additions" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -345,10 +367,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_SeVHdUd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_SeVHe0d-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" type="Check" command="_SeWWaUd-EfGFSP8Kk9hr2w"/>
-      </children>
-      <children xsi:type="menu:ToolBar" xmi:id="_SeVHgEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.cdt.lsp.CEditor" visible="false">
-        <tags>Draggable</tags>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_NaGhcEevEfG6HKOGJ00adQ" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" enabled="false" type="Check" command="_SeWWaUd-EfGFSP8Kk9hr2w"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_SeVHgUd-EfGFSP8Kk9hr2w" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -1163,18 +1182,18 @@
     <tags>View</tags>
     <tags>categoryTag:General</tags>
   </descriptors>
-  <trimContributions xmi:id="_SeWVIkd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.ide.application.trimcontribution.QuickAccess" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" toBeRendered="false" parentId="org.eclipse.ui.main.toolbar" positionInParent="last">
-    <children xsi:type="menu:ToolControl" xmi:id="_SeWVI0d-EfGFSP8Kk9hr2w" elementId="Spacer Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
+  <trimContributions xmi:id="_2r10UF9tEeO-yojH_y4TJA" elementId="org.eclipse.ui.ide.application.trimcontribution.QuickAccess" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" toBeRendered="false" parentId="org.eclipse.ui.main.toolbar" positionInParent="last">
+    <children xsi:type="menu:ToolControl" xmi:id="_76uUAF9tEeO-yojH_y4TJA" elementId="Spacer Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
       <tags>glue</tags>
       <tags>move_after:PerspectiveSpacer</tags>
       <tags>SHOW_RESTORE_MENU</tags>
     </children>
-    <children xsi:type="menu:ToolControl" xmi:id="_SeWVJEd-EfGFSP8Kk9hr2w" elementId="SearchField" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.quickaccess.SearchField">
+    <children xsi:type="menu:ToolControl" xmi:id="_8tJPcF9tEeO-yojH_y4TJA" elementId="SearchField" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.quickaccess.SearchField">
       <tags>move_after:Spacer Glue</tags>
       <tags>HIDEABLE</tags>
       <tags>SHOW_RESTORE_MENU</tags>
     </children>
-    <children xsi:type="menu:ToolControl" xmi:id="_SeWVJUd-EfGFSP8Kk9hr2w" elementId="Search-PS Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
+    <children xsi:type="menu:ToolControl" xmi:id="_9LgmcF9tEeO-yojH_y4TJA" elementId="Search-PS Glue" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.renderers.swt/org.eclipse.e4.ui.workbench.renderers.swt.LayoutModifierToolControl">
       <tags>glue</tags>
       <tags>move_after:SearchField</tags>
       <tags>SHOW_RESTORE_MENU</tags>
@@ -1971,7 +1990,7 @@
   <addons xmi:id="_SeW8EUd-EfGFSP8Kk9hr2w" elementId="MinMax Addon" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="_SeW8Ekd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="_SeW8E0d-EfGFSP8Kk9hr2w" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_SeW8FEd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_IYS0IKimEeS11vbz3f9ezw" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_SeW8FUd-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
   <categories xmi:id="_SeW8Fkd-EfGFSP8Kk9hr2w" elementId="org.eclipse.team.ui.category.team" name="Version control (Team)" description="Actions that apply when working with a version control system"/>
   <categories xmi:id="_SeW8F0d-EfGFSP8Kk9hr2w" elementId="org.eclipse.ui.category.views" name="Views" description="Commands for opening views"/>

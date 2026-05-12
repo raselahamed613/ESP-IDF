@@ -1,3 +1,3 @@
-additional_options=--compile-commands-dir\=G\:\\programming\\ESP-IDF\\ESP_STA_Http_Client_Thingspeak\\build
+additional_options=--compile-commands-dir\=G\:\\programming\\ESP-IDF\\git\\ESP-IDF\\mqtt_exampels\\build
 eclipse.preferences.version=1
 query_driver=C\:\\Espressif\\tools\\xtensa-esp-elf\\esp-13.2.0_20240530\\xtensa-esp-elf\\bin\\xtensa-esp32-elf-gcc.exe
