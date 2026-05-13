@@ -25,20 +25,15 @@
 #include "mqtt_client.h"
 
 
-
 /* The examples use WiFi configuration that you can set via project configuration menu
 
    If you'd rather not, just change the below entries to strings with
    the config you want - ie #define EXAMPLE_WIFI_SSID "mywifissid"
 */
-//#define ESP_WIFI_SSID      			CONFIG_ESP_WIFI_SSID
-//#define ESP_WIFI_PASS      			CONFIG_ESP_WIFI_PASSWORD
-//#define EXAMPLE_ESP_MAXIMUM_RETRY  	CONFIG_ESP_MAXIMUM_RETRY
+#define ESP_WIFI_SSID      "IoT"
+#define ESP_WIFI_PASS      "p1234567"
+#define ESP_MAXIMUM_RETRY  5
 
-#define ESP_WIFI_SSID      	"IoT"
-#define ESP_WIFI_PASS      	"p1234567"
-#define ESP_MAXIMUM_RETRY 	5
-#define THINGSPEAK_KEY		"PTJX0JD5NV5SAXCE"
 
 
 #if CONFIG_ESP_WPA3_SAE_PWE_HUNT_AND_PECK
@@ -54,6 +49,7 @@
 
 #define ESP_WIFI_SCAN_AUTH_MODE_THRESHOLD WIFI_AUTH_WPA2_PSK
 
+
 /* FreeRTOS event group to signal when we are connected*/
 static EventGroupHandle_t s_wifi_event_group;
 
@@ -68,9 +64,8 @@ static const char *TAG = "wifi station";
 static int s_retry_num = 0;
 
 int isConnected = 0;
+
 esp_mqtt_client_handle_t mqttClient;
-
-
 
 static void event_handler(void* arg, esp_event_base_t event_base,
                                 int32_t event_id, void* event_data)
@@ -175,6 +170,7 @@ void mqtt_publish_task (void *pvParameters)
 	}
 }
 
+
 static void mqtt_event_handler(void *handler_args, esp_event_base_t base, int32_t event_id, void *event_data)
 {
     ESP_LOGD(TAG, "Event dispatched from event loop base=%s, event_id=%" PRIi32, base, event_id);
@@ -183,9 +179,11 @@ static void mqtt_event_handler(void *handler_args, esp_event_base_t base, int32_
     int msg_id;
     switch ((esp_mqtt_event_id_t)event_id) {
     case MQTT_EVENT_CONNECTED:
-        ESP_LOGI(TAG, "MQTT_EVENT_CONNECTED");;
-        //msg_id = esp_mqtt_client_subscribe(client, "controllerstech/test1", 0);
-        //ESP_LOGI(TAG, "sent subscribe successful, msg_id=%d", msg_id);
+        ESP_LOGI(TAG, "MQTT_EVENT_CONNECTED");
+        msg_id = esp_mqtt_client_subscribe(client, "controllerstech/test1", 0);
+        ESP_LOGI(TAG, "sent subscribe successful, msg_id=%d", msg_id);
+	
+		xTaskCreate(mqtt_publish_task, "mqtt_publish_task", 4096, NULL, 5, NULL);
 
         break;
         
@@ -211,7 +209,6 @@ static void mqtt_event_handler(void *handler_args, esp_event_base_t base, int32_
         printf("DATA=%.*s\r\n", event->data_len, event->data);
         break;
         
-       
     case MQTT_EVENT_ERROR:
         ESP_LOGI(TAG, "MQTT_EVENT_ERROR");
         if (event->error_handle->error_type == MQTT_ERROR_TYPE_TCP_TRANSPORT) {
@@ -236,7 +233,8 @@ static void mqtt_start(void)
 {
     const esp_mqtt_client_config_t mqtt_cfg = {
         .broker = {
-            .address.uri = "mqtt://broker.hivemq.com",
+            //.address.uri = "mqtt://broker.hivemq.com",
+            .address.uri = "mqtt://raselahmed.online",
             .address.port = 1883
         },
     };
@@ -247,6 +245,8 @@ static void mqtt_start(void)
     esp_mqtt_client_register_event(client, ESP_EVENT_ANY_ID, mqtt_event_handler, NULL);
     esp_mqtt_client_start(client);
 }
+
+
 
 void app_main(void)
 {
@@ -262,7 +262,8 @@ void app_main(void)
     wifi_init_sta();
     
     if (isConnected) mqtt_start();
-    while (1){
+    while (1)
+    {
 		vTaskDelay(pdMS_TO_TICKS(1000));
-	  }
+	}
 }
