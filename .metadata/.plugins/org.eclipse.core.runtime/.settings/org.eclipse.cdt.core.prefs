@@ -22,8 +22,11 @@ config/ESP_STA_Http_Client_Thingspeak/com.espressif.idf.cmake.core.provider/defa
 config/ESP_STA_Http_Client_Thingspeak/com.espressif.idf.cmake.core.provider/default/cdt.toolChain.id=gcc-xtensa-esp32-toolchain-esp32.cmake
 config/ESP_STA_Http_Client_Thingspeak/com.espressif.idf.cmake.core.provider/default/cdt.toolChain.type=org.eclipse.cdt.build.gcc
 config/Mqtt_WiFi_station/cdt.launchMode=run
-config/Mqtt_WiFi_station/cdt.toolChain.id=gcc-riscv32-esp32c6-toolchain-esp32c6.cmake
+config/Mqtt_WiFi_station/cdt.toolChain.id=gcc-xtensa-esp32-toolchain-esp32.cmake
 config/Mqtt_WiFi_station/cdt.toolChain.type=org.eclipse.cdt.build.gcc
+config/Mqtt_WiFi_station/com.espressif.idf.cmake.core.provider/default/cdt.launchMode=run
+config/Mqtt_WiFi_station/com.espressif.idf.cmake.core.provider/default/cdt.toolChain.id=gcc-xtensa-esp32-toolchain-esp32.cmake
+config/Mqtt_WiFi_station/com.espressif.idf.cmake.core.provider/default/cdt.toolChain.type=org.eclipse.cdt.build.gcc
 config/mqtt_exampels/cdt.launchMode=run
 config/mqtt_exampels/cdt.toolChain.id=gcc-riscv32-esp32c6-toolchain-esp32c6.cmake
 config/mqtt_exampels/cdt.toolChain.type=org.eclipse.cdt.build.gcc
